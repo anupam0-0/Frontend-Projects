@@ -12,4 +12,4 @@
 [Sundown-Studio](https://sundown-sable.vercel.app/)
 
 ## Ongoing
-[ACM Student Chapter](acm-chapter.vercel.app) <br>
+[ACM Student Chapter](https://acm-chapter.vercel.app/) <br>
